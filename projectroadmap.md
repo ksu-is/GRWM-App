@@ -43,3 +43,16 @@ Wardrobe organization functionality.
 Outfit creation and planning features.
 Project documentation.
 Tested and functional application.
+
+Final Deliverables:
+Working Python-based GRWM application.
+Wardrobe organization and clothing management.
+Outfit creation and occasion-based searching.
+Outfit scheduling and planning.
+Persistent data storage.
+Tested and functional application.
+
+Future Improvements
+Develop a graphical user interface.
+Allow users to upload pictures of clothing.
+Allow users to edit and customize saved outfits.
